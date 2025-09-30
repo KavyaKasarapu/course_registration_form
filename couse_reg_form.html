@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration Form</title>
+</head>
+<body>
+    <h2>Course Registration Form</h2>
+    <form>
+        <fieldset>
+            <legend>Personal Details</legend>
+        <table>
+            <tr>
+            <td><label for="firstname">First Name</label></td>
+            <td><input type="text" name="firstname" id="fn" placeholder="Enter First Name"></input></td>
+            </tr>
+
+             <tr>
+            <td><label for="surname">Sur Name</label></td>
+            <td><input type="text" name="surname" id="sn" placeholder="Enter Surname" /></input></td>
+            </tr>
+
+            <tr>
+            <td><label for="mobile">Mobile number</label></td>
+             <td><input type="tel" name="mobilenumber" id="mn" placeholder="Enter mobilenumber" /></input></td>
+            </tr>
+
+            <tr>
+            <td><label for="email">Email</label></td>
+            <td><input type="email" name="email" id="em" placeholder="Eg:Kavyakasarapu55@gmail.com" /></input></td>
+            </tr>
+
+
+            <tr>
+            <td><label for="Passwoard">Password</label></td>
+            <td><input type="password" name="Passwod" id="pw" placeholder="********" /></input></td>
+            </tr>
+
+            <tr>
+            <td><label for="Passwoard">Confirm password</label></td>
+            <td><input type="password" name="Passwod" id="pw" placeholder="********" /></input></td>
+            </tr>
+ 
+             <tr>
+            <td><label for="dob">DOB</label></td>
+            <td><input type="date" name="dob" id="db"></input></td>
+            </tr>
+ 
+            <tr>
+            <td><label for="Gender">Gender</label><br/>
+            <td><input type="radio"/><label for="male">Male</label>
+                <input type="radio"/><label for="female">Female</label>
+                <input type="radio"/> <label for="others">Others</label></td>
+            </tr>
+        
+            <tr>
+                <td><label for="country">Select Country</label></td>
+                <td><select name="country" id="country">
+                    <option value="INDIA">INDIA</option>
+                    <option value="USA">USA</option>
+                    <option value="RUSSIA">RUSSIA</option>
+                    <option value="AUSTRALIA">AUSTRALIA</option></select><td>
+            </tr>
+            
+            <tr>
+                <td><label for="uploadpicture">Upload Picture</label></td>
+                <td><input type="file" name="uploadpicture" id="up"/> </td>
+            </tr>
+        </table>
+        <input type="submit" value="Reset"> <br/>
+        </fieldset>
+
+    <form>
+        <fieldset>
+          <legend>Course Details</legend>
+        <label for="selectcourse">Select Course</label> <br/>
+        <select name="country" id="cn">
+        <option value="java full stack">Java Full Stack </option>
+        <option value="python full stack">PYTHON FULL STACK</option>
+        <option value="java full stack with ai">JAVA FULL STACK WITH AI</option></select><br/>
+        <label for="delivery">Delivery Mode</label>
+        <input type="checkbox"/><label for="ONLINE">ONLINE</label>
+        <input type="checkbox"/><label for="OFFLINE">OFFLINE</label><br/>
+        <label for="Comments">Comments</label> <br/>
+        <textarea rows="4" cols="40" placeholder="Type Something..."></textarea></input> <br/>
+        <input type="submit" ></input>
+        </fieldset>
+    </form>
+</body>
+</html>
